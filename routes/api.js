@@ -13,7 +13,7 @@ router.put("/profile-update/:email_id",authVerification ,userController.update);
 
 //============for blog api==================
 router.post("/create-blog",authVerification, blogController.createBlog);
-router.get("/all-blog/:category_id/:brand_id/:per_page/:page_no", blogController.allBlog);
+router.get("/all-blog/:per_page/:page_no", blogController.allBlog);
 router.get("/single-blog/:id" ,blogController.singleBlog);
 router.put("/update-blog/:id",authVerification ,blogController.updateBlog);
 router.delete("/delete-blog/:id",authVerification ,blogController.deleteBlog);
