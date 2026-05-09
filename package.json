@@ -1,16 +1,12 @@
 {
-  "name": "blog-management-system",
+  "name": "news-portal-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Express, Node.js, MongoDB backend for a full-stack news portal website",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
     "dev": "nodemon app.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "axios": "^1.13.6",
     "bcrypt": "^6.0.0",
@@ -20,6 +16,7 @@
     "express": "^4.22.1",
     "express-mongo-sanitize": "^2.2.0",
     "express-rate-limit": "^8.3.1",
+    "express-validator": "^7.3.2",
     "form-data": "^4.0.5",
     "helmet": "^8.1.0",
     "hpp": "^0.2.3",

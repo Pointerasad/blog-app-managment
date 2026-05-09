@@ -1,24 +1,24 @@
-const jwt = require("jsonwebtoken");
+// const jwt = require("jsonwebtoken");
 
-exports.EncodeToken = (email,_id) =>{
+// exports.EncodeToken = (email,_id) =>{
       
-      let key = process.env.JWT_KEY;
-      let expire = process.env.JWT_Expire_Time;
+//       let key = process.env.JWT_KEY;
+//       let expire = process.env.JWT_Expire_Time;
 
-      let payload = { email , _id };
-      return jwt.sign(payload,key, {expiresIn: expire});
-};
+//       let payload = { email , _id };
+//       return jwt.sign(payload,key, {expiresIn: expire});
+// };
 
-exports.DecodeToken = (token) =>{
+// exports.DecodeToken = (token) =>{
 
-    try{
+//     try{
 
-     let key = process.env.JWT_KEY;
-     let decode = jwt.verify(token,key);
-     return decode;
+//      let key = process.env.JWT_KEY;
+//      let decode = jwt.verify(token,key);
+//      return decode;
 
-    }catch(error){
-        return null;
-    }
+//     }catch(error){
+//         return null;
+//     }
 
-}
+// }
